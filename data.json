@@ -207,7 +207,7 @@
         "rank": "Capitan",
         "role": "",
         "spec": "N/D",
-        "ilvl": 225,
+        "ilvl": 244,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/14177604",
         "id": "14177604",
         "prefix": "11/14",
@@ -222,7 +222,7 @@
         "rank": "Oficial",
         "role": "",
         "spec": "N/D",
-        "ilvl": 229,
+        "ilvl": 248,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/16453863",
         "id": "16453863",
         "prefix": "11/14",
@@ -237,7 +237,7 @@
         "rank": "Teniente",
         "role": "",
         "spec": "N/D",
-        "ilvl": 214,
+        "ilvl": 256,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/392267",
         "id": "392267",
         "prefix": "11/14",
@@ -248,11 +248,26 @@
         }
       },
       {
+        "name": "Camello",
+        "rank": "Teniente",
+        "role": "",
+        "spec": "N/D",
+        "ilvl": 250,
+        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/16689985",
+        "id": "16689985",
+        "prefix": "11/14",
+        "class": {
+          "name": "Cazador de Demonios",
+          "color": "#A330C9",
+          "abbr": "DH"
+        }
+      },
+      {
         "name": "Elhuezaso",
         "rank": "Heraldo",
         "role": "",
         "spec": "N/D",
-        "ilvl": 218,
+        "ilvl": 239,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/8632219",
         "id": "8632219",
         "prefix": "11/14",
@@ -282,7 +297,7 @@
         "rank": "Core",
         "role": "",
         "spec": "N/D",
-        "ilvl": 149,
+        "ilvl": 223,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/3989445",
         "id": "3989445",
         "prefix": "11/14",
@@ -297,7 +312,7 @@
         "rank": "Core",
         "role": "",
         "spec": "N/D",
-        "ilvl": 152,
+        "ilvl": 217,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/3996346",
         "id": "3996346",
         "prefix": "11/14",
@@ -312,7 +327,7 @@
         "rank": "Core",
         "role": "",
         "spec": "N/D",
-        "ilvl": 137,
+        "ilvl": 173,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/4346975",
         "id": "4346975",
         "prefix": "11/14",
@@ -323,11 +338,71 @@
         }
       },
       {
+        "name": "Liúdmila",
+        "rank": "Core",
+        "role": "",
+        "spec": "N/D",
+        "ilvl": 250,
+        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/4359933",
+        "id": "4359933",
+        "prefix": "11/14",
+        "class": {
+          "name": "Cazador",
+          "color": "#ABD473",
+          "abbr": "CZ"
+        }
+      },
+      {
+        "name": "Mazetazo",
+        "rank": "Core",
+        "role": "",
+        "spec": "N/D",
+        "ilvl": 250,
+        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/6809526",
+        "id": "6809526",
+        "prefix": "11/14",
+        "class": {
+          "name": "Guerrero",
+          "color": "#C79C6E",
+          "abbr": "GU"
+        }
+      },
+      {
+        "name": "Koedda",
+        "rank": "Core",
+        "role": "",
+        "spec": "N/D",
+        "ilvl": 257,
+        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/7688119",
+        "id": "7688119",
+        "prefix": "11/14",
+        "class": {
+          "name": "Cazador",
+          "color": "#ABD473",
+          "abbr": "CZ"
+        }
+      },
+      {
+        "name": "Khallenn",
+        "rank": "Core",
+        "role": "",
+        "spec": "N/D",
+        "ilvl": 250,
+        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/9302754",
+        "id": "9302754",
+        "prefix": "11/14",
+        "class": {
+          "name": "Chamán",
+          "color": "#0070DE",
+          "abbr": "CH"
+        }
+      },
+      {
         "name": "Carvedilol",
         "rank": "Core",
         "role": "",
         "spec": "N/D",
-        "ilvl": 156,
+        "ilvl": 232,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/9483827",
         "id": "9483827",
         "prefix": "11/14",
@@ -338,11 +413,41 @@
         }
       },
       {
+        "name": "Qatarsio",
+        "rank": "Core",
+        "role": "",
+        "spec": "N/D",
+        "ilvl": 198,
+        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/14356887",
+        "id": "14356887",
+        "prefix": "11/14",
+        "class": {
+          "name": "Mago",
+          "color": "#69CCF0",
+          "abbr": "MA"
+        }
+      },
+      {
+        "name": "Çorazón",
+        "rank": "Core",
+        "role": "",
+        "spec": "N/D",
+        "ilvl": 244,
+        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/14506646",
+        "id": "14506646",
+        "prefix": "11/14",
+        "class": {
+          "name": "Druida",
+          "color": "#FF7D0A",
+          "abbr": "DR"
+        }
+      },
+      {
         "name": "Цнюгдфяы",
         "rank": "Core",
         "role": "",
         "spec": "N/D",
-        "ilvl": 717,
+        "ilvl": 129,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/15117737",
         "id": "15117737",
         "prefix": "11/14",
@@ -353,18 +458,18 @@
         }
       },
       {
-        "name": "Elementorin",
+        "name": "Bajhëërix",
         "rank": "Core",
         "role": "",
         "spec": "N/D",
-        "ilvl": 161,
-        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/15655263",
-        "id": "15655263",
+        "ilvl": 249,
+        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/16127214",
+        "id": "16127214",
         "prefix": "11/14",
         "class": {
-          "name": "Chamán",
-          "color": "#0070DE",
-          "abbr": "CH"
+          "name": "Cazador de Demonios",
+          "color": "#A330C9",
+          "abbr": "DH"
         }
       },
       {
@@ -372,7 +477,7 @@
         "rank": "Core",
         "role": "",
         "spec": "N/D",
-        "ilvl": 172,
+        "ilvl": 231,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/16379397",
         "id": "16379397",
         "prefix": "11/14",
@@ -383,11 +488,26 @@
         }
       },
       {
+        "name": "Makamita",
+        "rank": "Core",
+        "role": "",
+        "spec": "N/D",
+        "ilvl": 250,
+        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/16407395",
+        "id": "16407395",
+        "prefix": "11/14",
+        "class": {
+          "name": "Sacerdote",
+          "color": "#FFFFFF",
+          "abbr": "SA"
+        }
+      },
+      {
         "name": "Handuyn",
         "rank": "Core",
         "role": "",
         "spec": "N/D",
-        "ilvl": 155,
+        "ilvl": 210,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/16481728",
         "id": "16481728",
         "prefix": "11/14",
@@ -402,7 +522,7 @@
         "rank": "Core",
         "role": "",
         "spec": "N/D",
-        "ilvl": 157,
+        "ilvl": 241,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/16502950",
         "id": "16502950",
         "prefix": "11/14",
@@ -417,7 +537,7 @@
         "rank": "Core",
         "role": "",
         "spec": "N/D",
-        "ilvl": 215,
+        "ilvl": 244,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/16598962",
         "id": "16598962",
         "prefix": "11/14",
@@ -428,18 +548,48 @@
         }
       },
       {
-        "name": "Camello",
+        "name": "Mantecaa",
+        "rank": "Core",
+        "role": "",
+        "spec": "N/D",
+        "ilvl": 242,
+        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/17070911",
+        "id": "17070911",
+        "prefix": "11/14",
+        "class": {
+          "name": "Guerrero",
+          "color": "#C79C6E",
+          "abbr": "GU"
+        }
+      },
+      {
+        "name": "Danorth",
         "rank": "Core",
         "role": "",
         "spec": "N/D",
         "ilvl": 239,
-        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/16689985",
-        "id": "16689985",
+        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/17432951",
+        "id": "17432951",
         "prefix": "11/14",
         "class": {
-          "name": "Cazador de Demonios",
-          "color": "#A330C9",
-          "abbr": "DH"
+          "name": "Brujo",
+          "color": "#9482C9",
+          "abbr": "BR"
+        }
+      },
+      {
+        "name": "Ahrim",
+        "rank": "Core",
+        "role": "",
+        "spec": "N/D",
+        "ilvl": 246,
+        "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/17436707",
+        "id": "17436707",
+        "prefix": "11/14",
+        "class": {
+          "name": "Evocador",
+          "color": "#33937F",
+          "abbr": "EV"
         }
       }
     ]
@@ -472,7 +622,7 @@
     "raids": [
       {
         "name": "La Aguja del Vacio",
-        "nm": 0,
+        "nm": 5,
         "hc": 0,
         "mm": 0,
         "icon": "https://wow.zamimg.com/uploads/screenshots/normal/1276306-tormenta-del-vacio.jpg",
@@ -558,7 +708,7 @@
       },
       {
         "name": "La Onirifalla",
-        "nm": 0,
+        "nm": 1,
         "hc": 0,
         "mm": 0,
         "icon": "https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/RW7VFH2WUIJM1771476923759.png",
@@ -572,7 +722,7 @@
             "image": "",
             "subtitle": "Alterná los grupos para entrar en Aln, rompé los escudos de las manifestaciones y rematalas afuera antes de que Chimaerus las devore.",
             "summary": "FASE PRINCIPAL. Dividí la banda en dos grupos, cada uno con un tanque y\nsanadores. En cada Agitación de polvo de Aln, entra solo el grupo asignado.\nAdentro se rompen los escudos de las manifestaciones. Eso las traslada\nafuera, donde el otro grupo debe matarlas antes de que lleguen al jefe.\n\nFASE AÉREA. A 100 de energía, Chimaerus usa Consumir y levanta vuelo.\nSi quedan manifestaciones vivas, las devora y se potencia. Esquivá las\npasadas marcadas y eliminá los refuerzos antes de que vuelva a aterrizar.\n\nHEROICO. Cada ronda suma más esencias inquietantes. Los jugadores con\nMiasma acuciante deben acercarse a un charco y pedir una disipación para\nlimpiarlo. Priorizá los charcos del centro y de las rutas de movimiento.",
-            "video": "",
+            "video": "https://www.youtube.com/watch?v=NNt1hbhhj3g",
             "roles": {
               "tank": "• AGITACIÓN DE POLVO DE ALN. Colocá el círculo a un costado para que entre\n  tu grupo. Después del impacto, el otro tanque provoca a Chimaerus.\n\n• DENTRO DE ALN. Agrupá las manifestaciones lejos del jefe antes de que\n  pierdan sus escudos. Usá mitigación para Golpes colosales y dejá los\n  charcos fuera de las rutas de movimiento.\n\n• FASE AÉREA. Agarrá los refuerzos que salen tras cada pasada. Evitá el\n  borde durante Consumir y ayudá a rematar todo antes del aterrizaje.",
               "healer": "• FASE PRINCIPAL. Entrá en Aln con tu grupo asignado. Prepará sanaciones\n  para Rugido discordante: cada rugido del horror colosal pega más fuerte\n  que el anterior.\n\n• FASE AÉREA. Reservá sanación de banda para Flema cáustica y vigilá\n  al grupo durante Consumir y el aterrizaje.\n\n• HEROICO. Disipá Miasma acuciante cuando el círculo del jugador toque\n  un charco. Coordiná la limpieza para recuperar espacio sin golpear\n  al resto del grupo.",
@@ -626,12 +776,12 @@
   "schedule": [
     {
       "day": "Lunes",
-      "time": "NM · 2:01 ST",
+      "time": "NM ·3:01 ST",
       "note": "MAIN PROGRESS"
     },
     {
       "day": "Martes",
-      "time": "NM · 2:01 ST",
+      "time": "NM · 3:01 ST",
       "note": "MAIN"
     },
     {
@@ -641,8 +791,18 @@
     },
     {
       "day": "Viernes",
-      "time": "NM",
-      "note": "ALTERS"
+      "time": "PvP PREMADE 4:05 st",
+      "note": "ACTIVIDAD"
+    },
+    {
+      "day": "Miércoles",
+      "time": "NM · 3:01 ST",
+      "note": "Continuacion"
+    },
+    {
+      "day": "Sábado",
+      "time": "PvP PREMADE 4:05 st",
+      "note": "ACTIVIDAD"
     }
   ],
   "mplus": {
@@ -673,6 +833,13 @@
   },
   "raids": [],
   "media": [
+    {
+      "id": "1796880559778-z7553q3562p",
+      "name": "¡UN NUEVO LOGRO PARA ORDEN DEL TORO!",
+      "date": "2026-08-10",
+      "description": "¡Felicidades a todos los integrantes de <Orden del Toro>!\n\nCon enorme orgullo anunciamos que nuestra hermandad ha conseguido derrotar a Chimaerus, el Dios Inconcebible, en dificultad Normal, marcando un nuevo hito en nuestra historia.\n\nEn la primera semana de apertura de la Temporada 1, logramos alcanzar este objetivo gracias al esfuerzo colectivo, la coordinación y el compromiso de todos los que formaron parte de esta aventura. Un resultado que refleja el trabajo que venimos realizando y las ganas de seguir creciendo como grupo.\n\nEste logro no representa únicamente una victoria frente a un jefe, sino también el resultado de la dedicación, la preparación y la voluntad de avanzar juntos. Cada intento, cada ajuste y cada aporte individual fueron fundamentales para alcanzar este objetivo.\n\nQueremos agradecer especialmente a todos los miembros que participaron en esta raid, por su tiempo, su compromiso y por formar parte de este nuevo capítulo de la hermandad.\n\nEste es apenas el comienzo. Nos esperan nuevos desafíos, encuentros más exigentes y objetivos que iremos conquistando como equipo. Seguiremos trabajando para consolidar nuestra progresión tanto en PvE como en PvP, manteniendo siempre los valores que representan a <Orden del Toro>: organización, respeto mutuo y compromiso real.\n\nQue esta victoria sea el impulso para todo lo que está por venir.\n\n¡Enhorabuena a todos! La historia de Orden del Toro continúa escribiéndose.\n\nAtentamente,\nRupp, Killer, Camello y Jazon\nOficiales de Orden del Toro",
+      "imageUrl": "uploads/1796880559748-867132427.png"
+    },
     {
       "id": "1795769343678-wzy4cldhda",
       "name": "ORDEN DEL TORO | UNA NUEVA ERA COMIENZA EN MIDNIGHT",
