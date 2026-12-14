@@ -207,10 +207,8 @@
         "rank": "Capitan",
         "role": "",
         "spec": "N/D",
-        "ilvl": 244,
+        "ilvl": 246,
         "armoryUrl": "https://firestorm-servers.com/es/community/armory/11/14/14177604",
-        "id": "14177604",
-        "prefix": "11/14",
         "class": {
           "name": "Guerrero",
           "color": "#C79C6E",
@@ -776,13 +774,13 @@
   "schedule": [
     {
       "day": "Lunes",
-      "time": "NM ·3:01 ST",
-      "note": "MAIN PROGRESS"
+      "time": "NM > HC ·3:01 ST",
+      "note": "La Onirifalla NM y HC"
     },
     {
       "day": "Martes",
       "time": "NM · 3:01 ST",
-      "note": "MAIN"
+      "note": "La Aguja del Vacio"
     },
     {
       "day": "Jueves",
@@ -797,7 +795,7 @@
     {
       "day": "Miércoles",
       "time": "NM · 3:01 ST",
-      "note": "Continuacion"
+      "note": "La Aguja del Vacio - Continuacion"
     },
     {
       "day": "Sábado",
