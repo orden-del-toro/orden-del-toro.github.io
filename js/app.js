@@ -404,12 +404,9 @@ function renderHomeHighlights() {
   const nextSchedule = schedule.map((item, index) => {
     const dayIndex = weekdayIndex[weekday(item.day)];
     if (dayIndex === undefined) return { item, index, delta: 99 };
-    let delta = (dayIndex - today + 7) % 7;
-    const timeMatch = String(item.time || '').match(/(?:^|\D)(\d{1,2}):(\d{2})/);
-    if (delta === 0 && timeMatch) {
-      const scheduledMinutes = Number(timeMatch[1]) * 60 + Number(timeMatch[2]);
-      if (scheduledMinutes < now.getHours() * 60 + now.getMinutes()) delta = 7;
-    }
+    // Keep today's raid as the next raid for the whole local calendar day,
+    // even when its start time has already passed.
+    const delta = (dayIndex - today + 7) % 7;
     return { item, index, delta };
   }).sort((a, b) => a.delta - b.delta || a.index - b.index)[0]?.item;
 
