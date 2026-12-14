@@ -397,24 +397,14 @@ function renderHomeHighlights() {
   if (rosterCount) rosterCount.textContent = getAllRosterMembers().length.toLocaleString('es');
 
   const schedule = Array.isArray(CONFIG?.schedule) ? CONFIG.schedule : [];
-  const weekday = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const weekdayIndex = { lunes: 0, martes: 1, miercoles: 2, jueves: 3, viernes: 4, sabado: 5, domingo: 6 };
-  const now = new Date();
-  const today = (now.getDay() + 6) % 7;
-  const nextSchedule = schedule.map((item, index) => {
-    const dayIndex = weekdayIndex[weekday(item.day)];
-    if (dayIndex === undefined) return { item, index, delta: 99 };
-    // Keep today's raid as the next raid for the whole local calendar day,
-    // even when its start time has already passed.
-    const delta = (dayIndex - today + 7) % 7;
-    return { item, index, delta };
-  }).sort((a, b) => a.delta - b.delta || a.index - b.index)[0]?.item;
+  const nextOccurrence = window.ODTRaidSchedule?.getNext(schedule);
+  const nextSchedule = nextOccurrence?.item;
 
   const day = document.getElementById('homeNextRaidDay');
   const time = document.getElementById('homeNextRaidTime');
   const note = document.getElementById('homeNextRaidNote');
-  if (day) day.textContent = nextSchedule?.day ? String(nextSchedule.day).toUpperCase() : '—';
-  if (time) time.textContent = nextSchedule?.time || 'Sin horario configurado';
+  if (day) day.textContent = nextOccurrence?.localDay ? nextOccurrence.localDay.toUpperCase() : '—';
+  if (time) time.textContent = nextOccurrence?.timeLabel || 'Sin horario configurado';
   if (note) {
     const noteValue = String(nextSchedule?.note || '').trim();
     const timeValue = String(nextSchedule?.time || '');
