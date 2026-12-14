@@ -3,6 +3,7 @@
 
   const SERVER_TIME_ZONE = 'Europe/Paris';
   const SERVER_WEEKDAYS = { monday: 0, tuesday: 1, wednesday: 2, thursday: 3, friday: 4, saturday: 5, sunday: 6 };
+  const SCHEDULE_DAYS = { lunes: 0, martes: 1, miercoles: 2, jueves: 3, viernes: 4, sabado: 5, domingo: 6 };
   const TIME_PATTERN = /(\d{1,2}):(\d{2})(?:\s*(?:ST|server\s*time))?/i;
 
   function zonedParts(date, timeZone) {
@@ -38,7 +39,7 @@
     const candidates = [];
 
     list.forEach((item, index) => {
-      const targetIndex = SERVER_WEEKDAYS[normalizedDay(item?.day)];
+      const targetIndex = SCHEDULE_DAYS[normalizedDay(item?.day)];
       if (targetIndex === undefined) return;
       const dayOffset = (targetIndex - todayIndex + 7) % 7;
       const timeMatch = String(item?.time || '').match(TIME_PATTERN);
