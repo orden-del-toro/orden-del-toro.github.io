@@ -774,33 +774,39 @@
   "schedule": [
     {
       "day": "Lunes",
-      "time": "NM > HC ·3:01 ST",
-      "note": "La Onirifalla"
+      "time": "3:01 ST",
+      "note": "La Onirifalla",
+      "type": "NM > HC"
     },
     {
       "day": "Martes",
-      "time": "NM · 3:01 ST",
-      "note": "La Aguja del Vacio"
+      "time": "3:01 ST",
+      "note": "La Aguja del Vacio",
+      "type": "NM"
     },
     {
       "day": "Jueves",
-      "time": "PvP PREMADE 4:05 st",
-      "note": "ACTIVIDAD"
+      "time": "4:05 st",
+      "note": "ACTIVIDAD",
+      "type": "PvP PREMADE"
     },
     {
       "day": "Viernes",
-      "time": "PvP PREMADE 4:05 st",
-      "note": "ACTIVIDAD"
+      "time": "4:05 st",
+      "note": "ACTIVIDAD",
+      "type": "PvP PREMADE"
     },
     {
       "day": "Miércoles",
-      "time": "NM · 3:01 ST",
-      "note": "La Aguja del Vacio - Continuacion"
+      "time": "3:01 ST",
+      "note": "La Aguja del Vacio - Continuacion",
+      "type": "NM"
     },
     {
       "day": "Sábado",
-      "time": "PvP PREMADE 4:05 st",
-      "note": "ACTIVIDAD"
+      "time": "4:05 st",
+      "note": "ACTIVIDAD",
+      "type": "PvP PREMADE"
     }
   ],
   "mplus": {

@@ -45,7 +45,7 @@
 
       await loadScript('js/documents.js?v=20261126-local');
       await loadScript('js/guide-patches.js?v=20261126-local-documents');
-      await loadScript('js/raid-schedule.js?v=20261220-country-code');
+      await loadScript('js/raid-schedule.js?v=20261220-country-code-fix1');
       await loadScript('js/member-showcase.js?v=20261127-members');
       await loadScript('js/app.js?v=20261220-schedule-fields');
       await loadScript('js/navigation.js');

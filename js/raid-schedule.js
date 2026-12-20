@@ -13,7 +13,8 @@
     IL: 'ISR', AE: 'ARE', SA: 'SAU', PK: 'PAK', BD: 'BGD', LK: 'LKA', NG: 'NGA', KE: 'KEN', MA: 'MAR', IS: 'ISL'
   };
   const TIME_ZONE_COUNTRIES = [
-    [/^America\/Argentina\//, 'ARG'], [/^America\/Bogota$/, 'COL'], [/^America\/Santiago$/, 'CHL'], [/^America\/Montevideo$/, 'URY'],
+    [/^America\/(?:Argentina\/.*|Buenos_Aires|Catamarca|Cordoba|Jujuy|Mendoza|Salta|San_Juan|San_Luis|Tucuman|Ushuaia|Rio_Gallegos)$/, 'ARG'],
+    [/^America\/Bogota$/, 'COL'], [/^America\/Santiago$/, 'CHL'], [/^America\/Montevideo$/, 'URY'],
     [/^America\/Asuncion$/, 'PRY'], [/^America\/La_Paz$/, 'BOL'], [/^America\/Lima$/, 'PER'], [/^America\/(?:Guayaquil|Galapagos)$/, 'ECU'],
     [/^America\/Caracas$/, 'VEN'], [/^America\/(?:Sao_Paulo|Manaus|Belem|Fortaleza|Recife|Bahia|Porto_Velho|Boa_Vista|Araguaina|Cuiaba|Campo_Grande|Maceio|Santarem)$/, 'BRA'],
     [/^America\/(?:Mexico_City|Cancun|Monterrey|Merida|Tijuana|Mazatlan|Chihuahua|Hermosillo|Matamoros|Ojinaga)$/, 'MEX'],
