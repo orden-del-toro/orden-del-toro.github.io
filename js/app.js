@@ -1040,7 +1040,12 @@ function renderSchedule() {
   const raidContainer = document.getElementById('raidScheduleContainer');
   if (!container && !raidContainer) return;
   const schedule = Array.isArray(CONFIG.schedule) ? CONFIG.schedule : [];
-  const renderItem = item => `<div class="odt-schedule-item"><span class="odt-schedule-day">${escapeHomeValue((item.day || '').toUpperCase())}</span><span class="odt-schedule-time">${escapeHomeValue(item.time || '')}</span>${item.note ? `<span class="odt-schedule-note">${escapeHomeValue(item.note)}</span>` : ''}</div>`;
+  const scheduleFields = item => window.ODTRaidSchedule?.splitEntry(item) || { type: item.type || '', time: item.time || '' };
+  const scheduleText = item => {
+    const fields = scheduleFields(item);
+    return [fields.type, fields.time].filter(Boolean).join(' · ');
+  };
+  const renderItem = item => `<div class="odt-schedule-item"><span class="odt-schedule-day">${escapeHomeValue((item.day || '').toUpperCase())}</span><span class="odt-schedule-time">${escapeHomeValue(scheduleText(item))}</span>${item.note ? `<span class="odt-schedule-note">${escapeHomeValue(item.note)}</span>` : ''}</div>`;
   if (container) container.innerHTML = schedule.map(renderItem).join('');
   if (raidContainer) {
     const week = [
@@ -1050,10 +1055,10 @@ function renderSchedule() {
     const dayKey = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
     const dayKeys = new Set(week.map(([key]) => key));
     const eventMarkup = item => {
-      const rawTime = String(item.time || 'Horario por confirmar').trim();
-      const parts = rawTime.split('·').map(part => part.trim()).filter(Boolean);
-      const type = parts.length > 1 ? parts.shift() : 'RAID';
-      const eventTime = parts.length ? parts.join(' · ') : rawTime;
+      const fields = scheduleFields(item);
+      const type = fields.type || 'RAID';
+      const eventTime = String(fields.time || 'Horario por confirmar').trim();
+      const rawTime = [type, eventTime].join(' · ');
       const zoneMatch = eventTime.match(/\b(ST|UTC[+-]\d{1,2})\s*$/i);
       const cleanTime = zoneMatch ? eventTime.slice(0, zoneMatch.index).trim() : eventTime;
       const note = item.note && !rawTime.toLowerCase().includes(String(item.note).toLowerCase())
