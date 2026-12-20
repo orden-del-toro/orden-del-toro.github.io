@@ -30,6 +30,25 @@
     return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
   }
 
+  function timeZoneAbbreviation(date) {
+    const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
+    const abbreviation = locale => new Intl.DateTimeFormat(locale, {
+      timeZone,
+      hour: '2-digit',
+      timeZoneName: 'short'
+    }).formatToParts(date).find(part => part.type === 'timeZoneName')?.value || '';
+    const local = abbreviation(navigator.language || 'es-AR');
+    if (local && !/^(?:GMT|UTC)[+-]/i.test(local)) return local;
+    if (/^America\/Argentina\//.test(timeZone)) return 'ART';
+    if (timeZone === 'Europe/Paris') {
+      const european = abbreviation('en-GB');
+      if (european && !/^(?:GMT|UTC)[+-]/i.test(european)) return european;
+    }
+    const english = abbreviation('en-US');
+    if (english && !/^(?:GMT|UTC)[+-]/i.test(english)) return english;
+    return local.replace(/^GMT/i, 'UTC') || 'UTC';
+  }
+
   function getNext(schedule, now = new Date()) {
     const list = Array.isArray(schedule) ? schedule : [];
     const todayIndex = (now.getDay() + 6) % 7;
@@ -68,7 +87,8 @@
     const localDate = [next.eventAt.getFullYear(), next.eventAt.getMonth(), next.eventAt.getDate()].join('-');
     const currentLocalDate = [now.getFullYear(), now.getMonth(), now.getDate()].join('-');
     const localTime = new Intl.DateTimeFormat('es-AR', { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(next.eventAt);
-    const timeLabel = String(next.item.time || '').replace(TIME_PATTERN, `${localTime} (hora local)`) || 'Horario por confirmar';
+    const timeZone = timeZoneAbbreviation(next.eventAt);
+    const timeLabel = String(next.item.time || '').replace(TIME_PATTERN, `${localTime} ${timeZone}`) || 'Horario por confirmar';
     return { ...next, localDay: String(next.item.day || ''), localTime, timeLabel, isLocalToday: localDate === currentLocalDate };
   }
 
