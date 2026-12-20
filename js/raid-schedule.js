@@ -2,7 +2,6 @@
   'use strict';
 
   const SERVER_TIME_ZONE = 'Europe/Paris';
-  const SERVER_WEEKDAYS = { monday: 0, tuesday: 1, wednesday: 2, thursday: 3, friday: 4, saturday: 5, sunday: 6 };
   const SCHEDULE_DAYS = { lunes: 0, martes: 1, miercoles: 2, jueves: 3, viernes: 4, sabado: 5, domingo: 6 };
   const TIME_PATTERN = /(\d{1,2}):(\d{2})(?:\s*(?:ST|server\s*time))?/i;
 
@@ -33,9 +32,7 @@
 
   function getNext(schedule, now = new Date()) {
     const list = Array.isArray(schedule) ? schedule : [];
-    const serverNow = zonedParts(now, SERVER_TIME_ZONE);
-    const serverWeekday = new Intl.DateTimeFormat('en-US', { timeZone: SERVER_TIME_ZONE, weekday: 'long' }).format(now).toLowerCase();
-    const todayIndex = SERVER_WEEKDAYS[serverWeekday];
+    const todayIndex = (now.getDay() + 6) % 7;
     const candidates = [];
 
     list.forEach((item, index) => {
@@ -47,15 +44,19 @@
       if (timeMatch) {
         const hour = Number(timeMatch[1]), minute = Number(timeMatch[2]);
         if (hour > 23 || minute > 59) return;
-        const serverDate = new Date(Date.UTC(serverNow.year, serverNow.month - 1, serverNow.day + dayOffset));
-        eventAt = dateInZone(serverDate.getUTCFullYear(), serverDate.getUTCMonth() + 1, serverDate.getUTCDate(), hour, minute, SERVER_TIME_ZONE);
+        let localScheduleDate = new Date(now.getFullYear(), now.getMonth(), now.getDate() + dayOffset);
+        function localEventTime(date) {
+          const serverInstant = dateInZone(date.getFullYear(), date.getMonth() + 1, date.getDate(), hour, minute, SERVER_TIME_ZONE);
+          return new Date(date.getFullYear(), date.getMonth(), date.getDate(), serverInstant.getHours(), serverInstant.getMinutes());
+        }
+        eventAt = localEventTime(localScheduleDate);
         if (eventAt <= now) {
-          const nextWeek = new Date(Date.UTC(serverDate.getUTCFullYear(), serverDate.getUTCMonth(), serverDate.getUTCDate() + 7));
-          eventAt = dateInZone(nextWeek.getUTCFullYear(), nextWeek.getUTCMonth() + 1, nextWeek.getUTCDate(), hour, minute, SERVER_TIME_ZONE);
+          localScheduleDate = new Date(localScheduleDate.getFullYear(), localScheduleDate.getMonth(), localScheduleDate.getDate() + 7);
+          eventAt = localEventTime(localScheduleDate);
         }
       } else {
-        const serverDate = new Date(Date.UTC(serverNow.year, serverNow.month - 1, serverNow.day + dayOffset));
-        eventAt = dayOffset === 0 ? new Date(now.getTime() + 1) : dateInZone(serverDate.getUTCFullYear(), serverDate.getUTCMonth() + 1, serverDate.getUTCDate(), 0, 0, SERVER_TIME_ZONE);
+        const localDate = new Date(now.getFullYear(), now.getMonth(), now.getDate() + dayOffset);
+        eventAt = dayOffset === 0 ? new Date(now.getTime() + 1) : new Date(localDate.getFullYear(), localDate.getMonth(), localDate.getDate());
       }
       candidates.push({ item, index, eventAt });
     });
@@ -64,12 +65,11 @@
     const next = candidates[0];
     if (!next) return null;
 
-    const localDay = new Intl.DateTimeFormat('es', { weekday: 'long' }).format(next.eventAt);
     const localDate = [next.eventAt.getFullYear(), next.eventAt.getMonth(), next.eventAt.getDate()].join('-');
     const currentLocalDate = [now.getFullYear(), now.getMonth(), now.getDate()].join('-');
     const localTime = new Intl.DateTimeFormat('es-AR', { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(next.eventAt);
     const timeLabel = String(next.item.time || '').replace(TIME_PATTERN, `${localTime} (hora local)`) || 'Horario por confirmar';
-    return { ...next, localDay, localTime, timeLabel, isLocalToday: localDate === currentLocalDate };
+    return { ...next, localDay: String(next.item.day || ''), localTime, timeLabel, isLocalToday: localDate === currentLocalDate };
   }
 
   root.ODTRaidSchedule = { getNext, serverTimeZone: SERVER_TIME_ZONE };
