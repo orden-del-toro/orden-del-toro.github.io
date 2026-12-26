@@ -759,39 +759,15 @@
   "schedule": [
     {
       "day": "Lunes",
-      "time": "3:01 ST",
-      "note": "La Onirifalla",
-      "type": "NM > HC"
+      "type": "NM",
+      "time": "La Onirifalla",
+      "note": "2:05 ST"
     },
     {
-      "day": "Martes",
-      "time": "3:01 ST",
-      "note": "La Aguja del Vacio",
-      "type": "NM"
-    },
-    {
-      "day": "Jueves",
-      "time": "4:05 st",
-      "note": "ACTIVIDAD",
-      "type": "PvP PREMADE"
-    },
-    {
-      "day": "Viernes",
-      "time": "4:05 st",
-      "note": "ACTIVIDAD",
-      "type": "PvP PREMADE"
-    },
-    {
-      "day": "Miércoles",
-      "time": "3:01 ST",
-      "note": "La Aguja del Vacio - Continuacion",
-      "type": "NM"
-    },
-    {
-      "day": "Sábado",
-      "time": "4:05 st",
-      "note": "ACTIVIDAD",
-      "type": "PvP PREMADE"
+      "day": "Lunes",
+      "type": "HC",
+      "time": "La Onirifalla",
+      "note": "4:05 ST"
     }
   ],
   "mplus": {
