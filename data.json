@@ -760,14 +760,56 @@
     {
       "day": "Lunes",
       "type": "NM",
-      "time": "La Onirifalla",
-      "note": "2:05 ST"
+      "time": "2:05 ST",
+      "note": "La Onirifalla"
     },
     {
       "day": "Lunes",
       "type": "HC",
-      "time": "La Onirifalla",
-      "note": "4:05 ST"
+      "time": "4:05 ST",
+      "note": "La Onirifalla"
+    },
+    {
+      "day": "Martes",
+      "type": "PvP",
+      "time": "16:05 ST",
+      "note": "Background Pre-made"
+    },
+    {
+      "day": "Martes",
+      "type": "NM",
+      "time": "2:05 ST",
+      "note": "Marcha a Quel'Danas"
+    },
+    {
+      "day": "Martes",
+      "type": "HC",
+      "time": "4:05 ST",
+      "note": "Marcha a Quel'Danas"
+    },
+    {
+      "day": "Jueves",
+      "type": "NM",
+      "time": "2:05 ST",
+      "note": "La Aguja del Vacio"
+    },
+    {
+      "day": "Jueves",
+      "type": "HC",
+      "time": "4:05 ST",
+      "note": "La Aguja del Vacio"
+    },
+    {
+      "day": "Viernes",
+      "type": "PROGRESION",
+      "time": "2:05 ST",
+      "note": "CUALQUIER RAID"
+    },
+    {
+      "day": "Sábado",
+      "type": "PvP",
+      "time": "16:05 ST",
+      "note": "Background Pre-made"
     }
   ],
   "mplus": {
